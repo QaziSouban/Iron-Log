@@ -21,3 +21,5 @@ The repository holds only the app code. Your workout records stay on the phone.
 
 ## Updating the app
 After editing any file, change `ironlog-v1` in sw.js to `v2`, then open the app twice (close it fully in between).
+
+            
